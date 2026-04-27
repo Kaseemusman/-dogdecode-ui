@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DogDecode Wireframe - Search</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="sidebar">
+        <div class="logo">DogDecode</div>
+        <nav class="nav">
+          <a class="nav-link" href="index.html">Home</a>
+          <a class="nav-link active" href="search.html">Search</a>
+          <a class="nav-link" href="#">Saved Results</a>
+          <a class="nav-link" href="#">Breed Risks</a>
+          <a class="nav-link" href="#">Profile</a>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header class="topbar">
+          <h1>Hello, Kaseem</h1>
+          <a class="logout" href="#">Log out</a>
+        </header>
+
+        <section class="panel">
+          <div class="panel-header">
+            <h2>Search Pane</h2>
+            <p>Find records across DogDecode using one search workflow.</p>
+          </div>
+
+          <div class="search-layout">
+            <select>
+              <option>Search by Gene</option>
+              <option>Search by Dog</option>
+              <option>Search by SNP</option>
+              <option>Search by Disease</option>
+            </select>
+            <input type="text" value="SOD1" />
+            <button>Search</button>
+          </div>
+        </section>
+
+        <section class="grid results">
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Search Results</h2>
+            </div>
+            <div class="result-box">
+              <strong>Gene Name:</strong> SOD1
+            </div>
+            <div class="result-box">
+              <strong>Linked Disease:</strong> Degenerative Myelopathy
+            </div>
+            <div class="result-box">
+              <strong>Related Breed Risk:</strong> Golden Retriever
+            </div>
+            <div class="result-box">
+              <strong>Related SNP:</strong> rsDOG-2049
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panel-header">
+              <h2>Details</h2>
+            </div>
+            <ul class="simple-list">
+              <li>Description of selected gene</li>
+              <li>Associated disease information</li>
+              <li>Breed-level risk note</li>
+              <li>Button to save result</li>
+            </ul>
+            <div class="button-row">
+              <button>Save Result</button>
+              <button class="secondary">Compare</button>
+            </div>
+          </div>
+        </section>
+
+        <footer class="footer">
+          <span>Unified Search for Dogs, SNPs, Genes, and Diseases</span>
+          <span>DogDecode © 2026 | Copy Right</span>
+          <span>Privacy Policy | Terms of Use | Support</span>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
